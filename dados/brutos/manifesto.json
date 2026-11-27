@@ -1,0 +1,76 @@
+{
+  "arquivos": {
+    "equipes_2017-18.csv": {
+      "bytes": 349159,
+      "fonte": "nba_api LeagueGameLog season=2017-18 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:29+00:00",
+      "sha256": "6c2c78e1a1e95753ed75cf33f92386592ff05f0c1b64b8ee0ea3dfec009376bd"
+    },
+    "equipes_2018-19.csv": {
+      "bytes": 350132,
+      "fonte": "nba_api LeagueGameLog season=2018-19 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:34+00:00",
+      "sha256": "d1c888e508e7c9350a46e7e3b2f859109090372dce84bd58127729d9bed5f441"
+    },
+    "equipes_2019-20.csv": {
+      "bytes": 301630,
+      "fonte": "nba_api LeagueGameLog season=2019-20 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:38+00:00",
+      "sha256": "217b0e3bf5ce908ec87d06ccd52e5c3b315ea0469ce20f2cbc09f9acb7612d3c"
+    },
+    "equipes_2020-21.csv": {
+      "bytes": 307655,
+      "fonte": "nba_api LeagueGameLog season=2020-21 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:41+00:00",
+      "sha256": "5672490fd1668ab70abdc32e0630f452c786eb44a0e4b03ed9802127e0e1bb6e"
+    },
+    "equipes_2021-22.csv": {
+      "bytes": 350316,
+      "fonte": "nba_api LeagueGameLog season=2021-22 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:45+00:00",
+      "sha256": "71fbc1a5f0da51ad1677ee977f8656ac17253f5d5ee7d7169fdd6333cb91fe54"
+    },
+    "equipes_2022-23.csv": {
+      "bytes": 350553,
+      "fonte": "nba_api LeagueGameLog season=2022-23 season_type=Regular Season player_or_team=T",
+      "obtido_utc": "2026-11-27T03:24:49+00:00",
+      "sha256": "dd52eedb48fcb34dee46cd151c8ed27494bc8af648b91632475323e81b9d200a"
+    },
+    "jogadores_2017-18.csv": {
+      "bytes": 3891271,
+      "fonte": "nba_api LeagueGameLog season=2017-18 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:27+00:00",
+      "sha256": "295c4655242010016fb338c509022fb2ed945f13cd019dfc204e068e57f2d649"
+    },
+    "jogadores_2018-19.csv": {
+      "bytes": 3906986,
+      "fonte": "nba_api LeagueGameLog season=2018-19 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:32+00:00",
+      "sha256": "95ced19fd44b1776c71ae8deb05dd4813a2fe2481d6f1df98cf452fec661a733"
+    },
+    "jogadores_2019-20.csv": {
+      "bytes": 3358305,
+      "fonte": "nba_api LeagueGameLog season=2019-20 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:36+00:00",
+      "sha256": "c3396da05372bacc5e1f323ab6bd47fb38622b5deed7608187cf58da9136e229"
+    },
+    "jogadores_2020-21.csv": {
+      "bytes": 3453605,
+      "fonte": "nba_api LeagueGameLog season=2020-21 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:40+00:00",
+      "sha256": "21c1c9c0bc65a5303fc335afcba4ee1288a19bb8a23042d1ce08a774f1b3f268"
+    },
+    "jogadores_2021-22.csv": {
+      "bytes": 3907061,
+      "fonte": "nba_api LeagueGameLog season=2021-22 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:43+00:00",
+      "sha256": "a32526d1669c3ea1329e32334ed263daeed5fd9740ed021ac1ea90dbbe1a5b09"
+    },
+    "jogadores_2022-23.csv": {
+      "bytes": 3886916,
+      "fonte": "nba_api LeagueGameLog season=2022-23 season_type=Regular Season player_or_team=P",
+      "obtido_utc": "2026-11-27T03:24:47+00:00",
+      "sha256": "6187829f7e1b029fa208bd392d3e73c700f1badb01c6210a9f118dc0c3914e96"
+    }
+  }
+}
