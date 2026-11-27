@@ -1,0 +1,33 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Credenciais
+.env
+*.key
+*.token
+
+# Logs da NBA: não são redistribuídos, pelos termos de uso da liga. O manifesto.json ao lado
+# deles vai para o git, para quem baixar os dados conferir se obteve os mesmos arquivos.
+dados/brutos/*.csv
+
+# Recriados pelo pipeline a partir dos brutos (modelos/ também é grande)
+dados/processados/*
+!dados/processados/.gitkeep
+modelos/*
+!modelos/.gitkeep
+
+# Perfil de exemplo, com dados sintéticos
+dados/exemplo/
+relatorios/exemplo/
+
+# Retratos do fluxo de dados: o pipeline não os recria, mas eles contêm dados brutos
+dados/interim/*
+!dados/interim/.gitkeep
+
+# relatorios/ não aparece aqui de propósito: tabelas, figuras e resultados.json dos dados
+# reais vão para o git, porque entram na monografia.

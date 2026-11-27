@@ -1,0 +1,17 @@
+[project]
+name = "ciclos-de-descanso-nba"
+version = "0.1.0"
+description = "Ciclos de descanso e eficiência de arremesso individual na NBA"
+authors = [{ name = "Samuel Paiva Bernardes" }]
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 99
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["testes"]
+pythonpath = ["."]
