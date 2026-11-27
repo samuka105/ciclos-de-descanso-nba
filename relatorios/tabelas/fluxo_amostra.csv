@@ -1,0 +1,5 @@
+etapa,observacoes,jogadores,jogador_temporadas
+log bruto (partidas disputadas),149588,1086,3283
+jogador-temporada com >= 50 jogos e >= 20 min/jogo,81788,439,1206
+exclui a primeira partida de cada temporada,80582,439,1206
+partidas com >= 5 tentativas de quadra,71517,439,1206

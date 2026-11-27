@@ -1,0 +1,1621 @@
+{
+  "estimacao": "REML; testes de Wald (z) para os efeitos fixos",
+  "escala": "desfechos em pontos percentuais (proporção x 100)",
+  "cenarios": {
+    "principal": "estrutura máxima, todas as partidas elegíveis",
+    "sem_temporadas_atipicas": "exclui 2019-20 e 2020-21",
+    "sem_afastamentos_longos": "exclui retornos após mais de 10 dias",
+    "com_efeito_temporada": "acrescenta efeitos fixos de temporada",
+    "apenas_intercepto": "estrutura parcimoniosa, só intercepto aleatório (Matuschek et al., 2017)"
+  },
+  "desfechos": {
+    "efg": {
+      "principal": {
+        "estrutura_final": "maxima",
+        "caminho_estrutura": [
+          {
+            "estrutura": "maxima",
+            "otimizador": "lbfgs",
+            "avisos": [],
+            "convergiu": true,
+            "problemas_singularidade": [],
+            "aceito": true
+          }
+        ],
+        "observacoes": 71517,
+        "jogadores": 439,
+        "log_verossimilhanca_reml": -311437.4056030634,
+        "variancia_residual": 350.02695299004677,
+        "cov_efeitos_aleatorios": {
+          "Group": {
+            "Group": 18.968655848850375,
+            "rest_1": -0.3961889033074045,
+            "rest_2": -0.36689950890773565,
+            "rest_3p": -0.2647254327442337
+          },
+          "rest_1": {
+            "Group": -0.3961889033074045,
+            "rest_1": 1.2813909758369362,
+            "rest_2": 1.131909780914603,
+            "rest_3p": 0.344594045154552
+          },
+          "rest_2": {
+            "Group": -0.36689950890773565,
+            "rest_1": 1.131909780914603,
+            "rest_2": 1.3520190923590851,
+            "rest_3p": 0.24508678878929155
+          },
+          "rest_3p": {
+            "Group": -0.2647254327442337,
+            "rest_1": 0.344594045154552,
+            "rest_2": 0.24508678878929155,
+            "rest_3p": 0.20579518818380088
+          }
+        },
+        "correlacoes_efeitos_aleatorios": {
+          "Group": {
+            "Group": 1.0,
+            "rest_1": -0.08036060510127706,
+            "rest_2": -0.07244984149251153,
+            "rest_3p": -0.13398611056409995
+          },
+          "rest_1": {
+            "Group": -0.08036060510127706,
+            "rest_1": 1.0000000000000002,
+            "rest_2": 0.8599626115128903,
+            "rest_3p": 0.6710414228282572
+          },
+          "rest_2": {
+            "Group": -0.07244984149251153,
+            "rest_1": 0.8599626115128903,
+            "rest_2": 0.9999999999999999,
+            "rest_3p": 0.46463388745733875
+          },
+          "rest_3p": {
+            "Group": -0.13398611056409995,
+            "rest_1": 0.6710414228282572,
+            "rest_2": 0.46463388745733875,
+            "rest_3p": 1.0
+          }
+        },
+        "efeitos_fixos": [
+          {
+            "termo": "Intercept",
+            "rotulo": "Intercepto (B2B)",
+            "estimativa": 51.65951169065831,
+            "erro_padrao": 0.29770156227320005,
+            "ic_inf": 51.07602735046153,
+            "ic_sup": 52.242996030855096,
+            "z": 173.527848816764,
+            "valor_p": 0.0
+          },
+          {
+            "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+            "rotulo": "PER: meio vs. início",
+            "estimativa": 0.683863286244419,
+            "erro_padrao": 0.16707568691504915,
+            "ic_inf": 0.35640095719863274,
+            "ic_sup": 1.0113256152902053,
+            "z": 4.093134667715802,
+            "valor_p": 4.2558038172337295e-05
+          },
+          {
+            "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+            "rotulo": "PER: fim vs. início",
+            "estimativa": 1.1251299351330866,
+            "erro_padrao": 0.17493669460223948,
+            "ic_inf": 0.7822603141382147,
+            "ic_sup": 1.4679995561279584,
+            "z": 6.43164052968612,
+            "valor_p": 1.2623399629455968e-10
+          },
+          {
+            "termo": "rest_1",
+            "rotulo": "1 dia vs. B2B",
+            "estimativa": 0.7800914578636723,
+            "erro_padrao": 0.20805542767200458,
+            "ic_inf": 0.37231031283846516,
+            "ic_sup": 1.1878726028888793,
+            "z": 3.749440553377303,
+            "valor_p": 0.00017722950143133067
+          },
+          {
+            "termo": "rest_2",
+            "rotulo": "2 dias vs. B2B",
+            "estimativa": 0.6815538229958961,
+            "erro_padrao": 0.2599762790929141,
+            "ic_inf": 0.17200967913905096,
+            "ic_sup": 1.191097966852741,
+            "z": 2.6216000374107686,
+            "valor_p": 0.00875180729903915
+          },
+          {
+            "termo": "rest_3p",
+            "rotulo": "3+ dias vs. B2B",
+            "estimativa": 0.6859435243394431,
+            "erro_padrao": 0.30764947864267733,
+            "ic_inf": 0.08296162633727089,
+            "ic_sup": 1.2889254223416153,
+            "z": 2.229626805693824,
+            "valor_p": 0.02577222875325199
+          },
+          {
+            "termo": "is_home",
+            "rotulo": "LOCAL (casa)",
+            "estimativa": 1.1445793012764467,
+            "erro_padrao": 0.14071926289410186,
+            "ic_inf": 0.8687746140729835,
+            "ic_sup": 1.4203839884799099,
+            "z": 8.13377840202161,
+            "valor_p": 4.161128929130348e-16
+          },
+          {
+            "termo": "opp_quality",
+            "rotulo": "QUAL (win% adv. - 0,5)",
+            "estimativa": -7.889838322949298,
+            "erro_padrao": 0.5019023431053237,
+            "ic_inf": -8.873548839191997,
+            "ic_sup": -6.906127806706598,
+            "z": -15.71986748285338,
+            "valor_p": 1.105546739419396e-55
+          }
+        ],
+        "r2_marginal": 0.004959873928934426,
+        "r2_condicional": 0.057045876728173725
+      },
+      "icc": {
+        "nulo": {
+          "var_entre_jogadores": 19.41317999601286,
+          "var_residual": 352.0456326456635,
+          "icc": 0.052261998734001155,
+          "convergiu": true,
+          "otimizador": "bfgs"
+        },
+        "ajustado": {
+          "var_entre_jogadores": 19.121315607189377,
+          "var_residual": 350.26812587257245,
+          "icc": 0.0517646512325583,
+          "convergiu": true,
+          "otimizador": "lbfgs"
+        }
+      },
+      "teste_inclinacoes": {
+        "aplicavel": true,
+        "estatistica": 2.515851575182751,
+        "graus_liberdade": 9,
+        "valor_p_conservador": 0.9804541462870064
+      },
+      "sensibilidade": {
+        "sem_temporadas_atipicas": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 51408,
+          "jogadores": 412,
+          "log_verossimilhanca_reml": -223822.89250192832,
+          "variancia_residual": 348.57095588612,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 18.809446578458726,
+              "rest_1": -1.1375237587873712,
+              "rest_2": -0.962911508185029,
+              "rest_3p": 0.07961122647351934
+            },
+            "rest_1": {
+              "Group": -1.1375237587873712,
+              "rest_1": 1.7501236447707438,
+              "rest_2": 1.8194424715019824,
+              "rest_3p": 1.0737522565259345
+            },
+            "rest_2": {
+              "Group": -0.962911508185029,
+              "rest_1": 1.8194424715019824,
+              "rest_2": 1.997226622734229,
+              "rest_3p": 1.1566619854242433
+            },
+            "rest_3p": {
+              "Group": 0.07961122647351934,
+              "rest_1": 1.0737522565259345,
+              "rest_2": 1.1566619854242433,
+              "rest_3p": 1.2134775960602486
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0000000000000002,
+              "rest_1": -0.19826136927635335,
+              "rest_2": -0.15710307842083493,
+              "rest_3p": 0.016663661100300087
+            },
+            "rest_1": {
+              "Group": -0.19826136927635335,
+              "rest_1": 1.0,
+              "rest_2": 0.9731735325339257,
+              "rest_3p": 0.7368071677824065
+            },
+            "rest_2": {
+              "Group": -0.15710307842083493,
+              "rest_1": 0.9731735325339257,
+              "rest_2": 0.9999999999999999,
+              "rest_3p": 0.7429796314458103
+            },
+            "rest_3p": {
+              "Group": 0.016663661100300087,
+              "rest_1": 0.7368071677824065,
+              "rest_2": 0.7429796314458103,
+              "rest_3p": 1.0
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 51.53032320316151,
+              "erro_padrao": 0.3306836342724889,
+              "ic_inf": 50.882195189710615,
+              "ic_sup": 52.1784512166124,
+              "z": 155.8296748386999,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.47801607634479365,
+              "erro_padrao": 0.19992360319753857,
+              "ic_inf": 0.08617301441814124,
+              "ic_sup": 0.869859138271446,
+              "z": 2.3909937030920765,
+              "valor_p": 0.01680284105689581
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.031786732180971,
+              "erro_padrao": 0.20609442703503397,
+              "ic_inf": 0.6278490777778865,
+              "ic_sup": 1.4357243865840557,
+              "z": 5.006378615010186,
+              "valor_p": 5.54636105415434e-07
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.7825513786736569,
+              "erro_padrao": 0.2468574284534599,
+              "ic_inf": 0.2987197095887023,
+              "ic_sup": 1.2663830477586115,
+              "z": 3.170054000709124,
+              "valor_p": 0.0015241060990503828
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.6838643358279572,
+              "erro_padrao": 0.30291802759355596,
+              "ic_inf": 0.09015591147667723,
+              "ic_sup": 1.2775727601792373,
+              "z": 2.257588765055412,
+              "valor_p": 0.023971309744076578
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.9031209002806517,
+              "erro_padrao": 0.36729408574899236,
+              "ic_inf": 0.18323772047806042,
+              "ic_sup": 1.623004080083243,
+              "z": 2.4588495576752676,
+              "valor_p": 0.013938301208095043
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.3338506077136705,
+              "erro_padrao": 0.1659030025989135,
+              "ic_inf": 1.008686697692745,
+              "ic_sup": 1.6590145177345959,
+              "z": 8.039942537618701,
+              "valor_p": 8.98806104573549e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.122063502071649,
+              "erro_padrao": 0.598857571905567,
+              "ic_inf": -8.295802774875666,
+              "ic_sup": -5.948324229267632,
+              "z": -11.89275019001466,
+              "valor_p": 1.290848371621384e-32
+            }
+          ],
+          "r2_marginal": 0.004611701133180632,
+          "r2_condicional": 0.05508463383602478
+        },
+        "sem_afastamentos_longos": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 70858,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -308577.70460399234,
+          "variancia_residual": 350.0814439241168,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 19.10850473959366,
+              "rest_1": -0.4001765411244653,
+              "rest_2": -0.2961141725503952,
+              "rest_3p": -0.6599472111353435
+            },
+            "rest_1": {
+              "Group": -0.4001765411244653,
+              "rest_1": 1.3153928672962134,
+              "rest_2": 1.0753168628900747,
+              "rest_3p": 0.7968581672503352
+            },
+            "rest_2": {
+              "Group": -0.2961141725503952,
+              "rest_1": 1.0753168628900747,
+              "rest_2": 1.0975510042501389,
+              "rest_3p": 0.38789786597241693
+            },
+            "rest_3p": {
+              "Group": -0.6599472111353435,
+              "rest_1": 0.7968581672503352,
+              "rest_2": 0.38789786597241693,
+              "rest_3p": 1.1799728845431643
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 0.9999999999999998,
+              "rest_1": -0.07981978114104205,
+              "rest_2": -0.06465967033780526,
+              "rest_3p": -0.13898240801126532
+            },
+            "rest_1": {
+              "Group": -0.07981978114104205,
+              "rest_1": 1.0000000000000002,
+              "rest_2": 0.8949450274967911,
+              "rest_3p": 0.6396129868911115
+            },
+            "rest_2": {
+              "Group": -0.06465967033780526,
+              "rest_1": 0.8949450274967911,
+              "rest_2": 0.9999999999999998,
+              "rest_3p": 0.34085449128135975
+            },
+            "rest_3p": {
+              "Group": -0.13898240801126532,
+              "rest_1": 0.6396129868911115,
+              "rest_2": 0.34085449128135975,
+              "rest_3p": 0.9999999999999998
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 51.67341630321195,
+              "erro_padrao": 0.29846487692689605,
+              "ic_inf": 51.088435893785054,
+              "ic_sup": 52.25839671263885,
+              "z": 173.13064383072614,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.6646721027533429,
+              "erro_padrao": 0.16774319806115964,
+              "ic_inf": 0.33590147590190095,
+              "ic_sup": 0.9934427296047847,
+              "z": 3.96243847998535,
+              "valor_p": 7.418812734510143e-05
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.1066983315308843,
+              "erro_padrao": 0.17582263519834043,
+              "ic_inf": 0.7620922988752126,
+              "ic_sup": 1.451304364186556,
+              "z": 6.294401914079208,
+              "valor_p": 3.085873287371477e-10
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.7709594606937605,
+              "erro_padrao": 0.2081997918259581,
+              "ic_inf": 0.3628953671261459,
+              "ic_sup": 1.1790235542613752,
+              "z": 3.7029790180493265,
+              "valor_p": 0.00021308251138817092
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.6694559793854833,
+              "erro_padrao": 0.25826957488847363,
+              "ic_inf": 0.1632569143016046,
+              "ic_sup": 1.1756550444693619,
+              "z": 2.5920822445871483,
+              "valor_p": 0.00953969626486641
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.8507616652771004,
+              "erro_padrao": 0.325258133492352,
+              "ic_inf": 0.21326743795336933,
+              "ic_sup": 1.4882558926008316,
+              "z": 2.6156507022355675,
+              "valor_p": 0.008905761110010303
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.1787780985205698,
+              "erro_padrao": 0.14138447400777338,
+              "ic_inf": 0.9016696214921947,
+              "ic_sup": 1.455886575548945,
+              "z": 8.337394235068272,
+              "valor_p": 7.594552606961866e-17
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.866078444691438,
+              "erro_padrao": 0.5042103892949745,
+              "ic_inf": -8.854312648340509,
+              "ic_sup": -6.877844241042368,
+              "z": -15.600786123606834,
+              "valor_p": 7.19032424546701e-55
+            }
+          ],
+          "r2_marginal": 0.0049882682610007,
+          "r2_condicional": 0.05746657166984313
+        },
+        "com_efeito_temporada": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 71517,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -311380.42530056386,
+          "variancia_residual": 349.5122998410573,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 18.274140457148405,
+              "rest_1": -0.2639354492836066,
+              "rest_2": -0.3885265910695553,
+              "rest_3p": -0.41370849550226624
+            },
+            "rest_1": {
+              "Group": -0.2639354492836066,
+              "rest_1": 1.3143351293792216,
+              "rest_2": 1.1436832325606971,
+              "rest_3p": 0.4249326642874714
+            },
+            "rest_2": {
+              "Group": -0.3885265910695553,
+              "rest_1": 1.1436832325606971,
+              "rest_2": 1.4102260925302443,
+              "rest_3p": 0.3028601833169
+            },
+            "rest_3p": {
+              "Group": -0.41370849550226624,
+              "rest_1": 0.4249326642874714,
+              "rest_2": 0.3028601833169,
+              "rest_3p": 0.23234040149989466
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0000000000000002,
+              "rest_1": -0.053855019464780086,
+              "rest_2": -0.07653461385272306,
+              "rest_3p": -0.20077682960123053
+            },
+            "rest_1": {
+              "Group": -0.053855019464780086,
+              "rest_1": 0.9999999999999998,
+              "rest_2": 0.8400561645753984,
+              "rest_3p": 0.7689616670304307
+            },
+            "rest_2": {
+              "Group": -0.07653461385272306,
+              "rest_1": 0.8400561645753984,
+              "rest_2": 0.9999999999999999,
+              "rest_3p": 0.5290971719120942
+            },
+            "rest_3p": {
+              "Group": -0.20077682960123053,
+              "rest_1": 0.7689616670304307,
+              "rest_2": 0.5290971719120942,
+              "rest_3p": 1.0
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 50.65090017359331,
+              "erro_padrao": 0.33990639472892953,
+              "ic_inf": 49.98469588180975,
+              "ic_sup": 51.317104465376865,
+              "z": 149.01426086433787,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.6895535566409137,
+              "erro_padrao": 0.16946781811191508,
+              "ic_inf": 0.35740273660297545,
+              "ic_sup": 1.0217043766788518,
+              "z": 4.068935118911712,
+              "valor_p": 4.7228495351895816e-05
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.1254149392294897,
+              "erro_padrao": 0.18013694574153133,
+              "ic_inf": 0.7723530132910423,
+              "ic_sup": 1.478476865167937,
+              "z": 6.247552019918702,
+              "valor_p": 4.1693544540242056e-10
+            },
+            {
+              "termo": "C(season)[T.2018-19]",
+              "rotulo": "C(season)[T.2018-19]",
+              "estimativa": 0.027226902018644434,
+              "erro_padrao": 0.24890974164602817,
+              "ic_inf": -0.46062722700874037,
+              "ic_sup": 0.5150810310460292,
+              "z": 0.10938463813667652,
+              "valor_p": 0.9128974176240185
+            },
+            {
+              "termo": "C(season)[T.2019-20]",
+              "rotulo": "C(season)[T.2019-20]",
+              "estimativa": 0.9384863418724387,
+              "erro_padrao": 0.27504438332169784,
+              "ic_inf": 0.39940925641188185,
+              "ic_sup": 1.4775634273329956,
+              "z": 3.412126910349465,
+              "valor_p": 0.0006445809601840674
+            },
+            {
+              "termo": "C(season)[T.2020-21]",
+              "rotulo": "C(season)[T.2020-21]",
+              "estimativa": 1.6667163055464618,
+              "erro_padrao": 0.283403077460226,
+              "ic_inf": 1.1112564806166034,
+              "ic_sup": 2.22217613047632,
+              "z": 5.881080475494751,
+              "valor_p": 4.075969172606133e-09
+            },
+            {
+              "termo": "C(season)[T.2021-22]",
+              "rotulo": "C(season)[T.2021-22]",
+              "estimativa": 1.1280937455918365,
+              "erro_padrao": 0.27434317703957584,
+              "ic_inf": 0.590390999189972,
+              "ic_sup": 1.6657964919937012,
+              "z": 4.111980322474364,
+              "valor_p": 3.9227974073995795e-05
+            },
+            {
+              "termo": "C(season)[T.2022-23]",
+              "rotulo": "C(season)[T.2022-23]",
+              "estimativa": 2.551755918171067,
+              "erro_padrao": 0.27705021178933137,
+              "ic_inf": 2.008747481154783,
+              "ic_sup": 3.094764355187351,
+              "z": 9.210445650593543,
+              "valor_p": 3.247737159503828e-20
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.7652237048156129,
+              "erro_padrao": 0.20823997250600218,
+              "ic_inf": 0.35708085856223754,
+              "ic_sup": 1.1733665510689881,
+              "z": 3.674720542875391,
+              "valor_p": 0.00023810989146459368
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.7022586900802577,
+              "erro_padrao": 0.26047880018932706,
+              "ic_inf": 0.19172962297297158,
+              "ic_sup": 1.2127877571875438,
+              "z": 2.6960301167305216,
+              "valor_p": 0.007017132195991858
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.6607527821537129,
+              "erro_padrao": 0.30788672464293276,
+              "ic_inf": 0.05730589053556401,
+              "ic_sup": 1.264199673771862,
+              "z": 2.1460905237795216,
+              "valor_p": 0.03186575717113213
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.1438338627968871,
+              "erro_padrao": 0.14061764054932846,
+              "ic_inf": 0.8682283517292042,
+              "ic_sup": 1.41943937386457,
+              "z": 8.134355393309503,
+              "valor_p": 4.1413598159415176e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.899247385167235,
+              "erro_padrao": 0.5015533113141596,
+              "ic_inf": -8.882273811669794,
+              "ic_sup": -6.916220958664677,
+              "z": -15.74956680969724,
+              "valor_p": 6.9153392916749e-56
+            }
+          ],
+          "r2_marginal": 0.007264157501854777,
+          "r2_condicional": 0.05793738163845538
+        },
+        "apenas_intercepto": {
+          "estrutura_final": "intercepto",
+          "caminho_estrutura": [
+            {
+              "estrutura": "intercepto",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 71517,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -311438.663528851,
+          "variancia_residual": 350.26812587257245,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 19.121315607189377
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0000000000000002
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 51.670750621825064,
+              "erro_padrao": 0.29698552700402286,
+              "ic_inf": 51.088669684967535,
+              "ic_sup": 52.252831558682594,
+              "z": 173.98406967193776,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.6861538684318212,
+              "erro_padrao": 0.16708379260687065,
+              "ic_inf": 0.358675652521995,
+              "ic_sup": 1.0136320843416475,
+              "z": 4.1066452809475305,
+              "valor_p": 4.01447002902698e-05
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.1254708442348034,
+              "erro_padrao": 0.1749371055473891,
+              "ic_inf": 0.7826004178022387,
+              "ic_sup": 1.4683412706673682,
+              "z": 6.433574173490153,
+              "valor_p": 1.2463772844687254e-10
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.7646906512768171,
+              "erro_padrao": 0.1971721208701591,
+              "ic_inf": 0.378240395615927,
+              "ic_sup": 1.1511409069377072,
+              "z": 3.8782899321774695,
+              "valor_p": 0.00010519330505621112
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.6622540209559609,
+              "erro_padrao": 0.24990095539299426,
+              "ic_inf": 0.17245714868354156,
+              "ic_sup": 1.1520508932283802,
+              "z": 2.650065982799066,
+              "valor_p": 0.008047605216593104
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.6776488378105598,
+              "erro_padrao": 0.30560462171595537,
+              "ic_inf": 0.0786747857383,
+              "ic_sup": 1.2766228898828196,
+              "z": 2.217403761780807,
+              "valor_p": 0.026595512888931524
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.143533052606305,
+              "erro_padrao": 0.14068954914905468,
+              "ic_inf": 0.86778660327298,
+              "ic_sup": 1.41927950193963,
+              "z": 8.128059685476565,
+              "valor_p": 4.362164328836659e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.892771479516021,
+              "erro_padrao": 0.5018540498681175,
+              "ic_inf": -8.8763873427531,
+              "ic_sup": -6.909155616278943,
+              "z": -15.727224840748354,
+              "valor_p": 9.843163242122944e-56
+            }
+          ],
+          "r2_marginal": 0.004951958773467961,
+          "r2_condicional": 0.056460273587199704
+        }
+      }
+    },
+    "ts": {
+      "principal": {
+        "estrutura_final": "maxima",
+        "caminho_estrutura": [
+          {
+            "estrutura": "maxima",
+            "otimizador": "lbfgs",
+            "avisos": [],
+            "convergiu": true,
+            "problemas_singularidade": [],
+            "aceito": true
+          }
+        ],
+        "observacoes": 71517,
+        "jogadores": 439,
+        "log_verossimilhanca_reml": -307277.3606913147,
+        "variancia_residual": 311.61909674166037,
+        "cov_efeitos_aleatorios": {
+          "Group": {
+            "Group": 16.37157622793766,
+            "rest_1": -0.6229547365478696,
+            "rest_2": -0.5741834087116154,
+            "rest_3p": -1.42828113771624
+          },
+          "rest_1": {
+            "Group": -0.6229547365478696,
+            "rest_1": 1.5105301677811571,
+            "rest_2": 1.188891838929376,
+            "rest_3p": 0.9103206095358639
+          },
+          "rest_2": {
+            "Group": -0.5741834087116154,
+            "rest_1": 1.188891838929376,
+            "rest_2": 1.272121457133761,
+            "rest_3p": 0.5638914921983007
+          },
+          "rest_3p": {
+            "Group": -1.42828113771624,
+            "rest_1": 0.9103206095358639,
+            "rest_2": 0.5638914921983007,
+            "rest_3p": 0.9842569347058779
+          }
+        },
+        "correlacoes_efeitos_aleatorios": {
+          "Group": {
+            "Group": 1.0000000000000002,
+            "rest_1": -0.12526984595014312,
+            "rest_2": -0.12581751490043494,
+            "rest_3p": -0.3558067737934911
+          },
+          "rest_1": {
+            "Group": -0.12526984595014312,
+            "rest_1": 1.0000000000000002,
+            "rest_2": 0.8576564443943872,
+            "rest_3p": 0.7465784191361258
+          },
+          "rest_2": {
+            "Group": -0.12581751490043494,
+            "rest_1": 0.8576564443943872,
+            "rest_2": 1.0,
+            "rest_3p": 0.503937887938473
+          },
+          "rest_3p": {
+            "Group": -0.3558067737934911,
+            "rest_1": 0.7465784191361258,
+            "rest_2": 0.503937887938473,
+            "rest_3p": 0.9999999999999999
+          }
+        },
+        "efeitos_fixos": [
+          {
+            "termo": "Intercept",
+            "rotulo": "Intercepto (B2B)",
+            "estimativa": 54.755312707443125,
+            "erro_padrao": 0.2796061986116053,
+            "ic_inf": 54.20729462831022,
+            "ic_sup": 55.303330786576026,
+            "z": 195.83011027413775,
+            "valor_p": 0.0
+          },
+          {
+            "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+            "rotulo": "PER: meio vs. início",
+            "estimativa": 0.8243003942973118,
+            "erro_padrao": 0.1576445347432889,
+            "ic_inf": 0.5153227838408923,
+            "ic_sup": 1.1332780047537314,
+            "z": 5.228854876825364,
+            "valor_p": 1.705631807747854e-07
+          },
+          {
+            "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+            "rotulo": "PER: fim vs. início",
+            "estimativa": 1.227681171870194,
+            "erro_padrao": 0.16505115792418953,
+            "ic_inf": 0.9041868467321499,
+            "ic_sup": 1.5511754970082383,
+            "z": 7.438185755922333,
+            "valor_p": 1.0207745769944057e-13
+          },
+          {
+            "termo": "rest_1",
+            "rotulo": "1 dia vs. B2B",
+            "estimativa": 0.5652239686218019,
+            "erro_padrao": 0.20019662227465418,
+            "ic_inf": 0.17284579913691056,
+            "ic_sup": 0.9576021381066933,
+            "z": 2.8233441813336824,
+            "valor_p": 0.0047525521275563615
+          },
+          {
+            "termo": "rest_2",
+            "rotulo": "2 dias vs. B2B",
+            "estimativa": 0.4684849457117377,
+            "erro_padrao": 0.24742086494257406,
+            "ic_inf": -0.016451038599456347,
+            "ic_sup": 0.9534209300229317,
+            "z": 1.8934738823278798,
+            "valor_p": 0.05829487829084492
+          },
+          {
+            "termo": "rest_3p",
+            "rotulo": "3+ dias vs. B2B",
+            "estimativa": 0.4623297276828031,
+            "erro_padrao": 0.29649412513857276,
+            "ic_inf": -0.11878807921651136,
+            "ic_sup": 1.0434475345821177,
+            "z": 1.5593217149470453,
+            "valor_p": 0.11892025466416775
+          },
+          {
+            "termo": "is_home",
+            "rotulo": "LOCAL (casa)",
+            "estimativa": 1.0994163098642993,
+            "erro_padrao": 0.13279374210665704,
+            "ic_inf": 0.8391453579629514,
+            "ic_sup": 1.359687261765647,
+            "z": 8.279127407835771,
+            "valor_p": 1.2408112587645494e-16
+          },
+          {
+            "termo": "opp_quality",
+            "rotulo": "QUAL (win% adv. - 0,5)",
+            "estimativa": -7.9000736475057245,
+            "erro_padrao": 0.4736034178446988,
+            "ic_inf": -8.828319289436408,
+            "ic_sup": -6.97182800557504,
+            "z": -16.68077836823439,
+            "valor_p": 1.8084709116998547e-62
+          }
+        ],
+        "r2_marginal": 0.005525620860502042,
+        "r2_condicional": 0.05525135587001319
+      },
+      "icc": {
+        "nulo": {
+          "var_entre_jogadores": 16.524764858169572,
+          "var_residual": 313.6415809366505,
+          "icc": 0.05004981600528962,
+          "convergiu": true,
+          "otimizador": "bfgs"
+        },
+        "ajustado": {
+          "var_entre_jogadores": 16.26876209279159,
+          "var_residual": 311.87625553606273,
+          "icc": 0.049577964676557236,
+          "convergiu": true,
+          "otimizador": "bfgs"
+        }
+      },
+      "teste_inclinacoes": {
+        "aplicavel": true,
+        "estatistica": 4.057826973730698,
+        "graus_liberdade": 9,
+        "valor_p_conservador": 0.9075653977365181
+      },
+      "sensibilidade": {
+        "sem_temporadas_atipicas": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "powell",
+              "avisos": [
+                "bfgs: Gradient optimization failed, |grad| = 34.817844",
+                "bfgs: Maximum Likelihood optimization failed to converge. Check mle_retvals",
+                "bfgs: MixedLM optimization failed, trying a different optimizer may help.",
+                "lbfgs: Gradient optimization failed, |grad| = 384.719975",
+                "lbfgs: Maximum Likelihood optimization failed to converge. Check mle_retvals",
+                "lbfgs: MixedLM optimization failed, trying a different optimizer may help."
+              ],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 51408,
+          "jogadores": 412,
+          "log_verossimilhanca_reml": -220859.4209589514,
+          "variancia_residual": 309.9717659891622,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 24.320109091845634,
+              "rest_1": -7.171048342768651,
+              "rest_2": -6.351016167505718,
+              "rest_3p": -7.380135776419266
+            },
+            "rest_1": {
+              "Group": -7.171048342768651,
+              "rest_1": 6.145010550624744,
+              "rest_2": 4.886345778845491,
+              "rest_3p": 6.218433198939197
+            },
+            "rest_2": {
+              "Group": -6.351016167505718,
+              "rest_1": 4.886345778845491,
+              "rest_2": 4.752547052073108,
+              "rest_3p": 3.936463492160704
+            },
+            "rest_3p": {
+              "Group": -7.380135776419266,
+              "rest_1": 6.218433198939197,
+              "rest_2": 3.936463492160704,
+              "rest_3p": 7.515032979756381
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0,
+              "rest_1": -0.5865952939477221,
+              "rest_2": -0.5907411802270697,
+              "rest_3p": -0.545903837297781
+            },
+            "rest_1": {
+              "Group": -0.5865952939477221,
+              "rest_1": 1.0,
+              "rest_2": 0.9041899325773264,
+              "rest_3p": 0.9150697765430552
+            },
+            "rest_2": {
+              "Group": -0.5907411802270697,
+              "rest_1": 0.9041899325773264,
+              "rest_2": 1.0000000000000002,
+              "rest_3p": 0.658684691316463
+            },
+            "rest_3p": {
+              "Group": -0.545903837297781,
+              "rest_1": 0.9150697765430552,
+              "rest_2": 0.658684691316463,
+              "rest_3p": 1.0000000000000002
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 54.61851873242244,
+              "erro_padrao": 0.3437340726889583,
+              "ic_inf": 53.94481232969281,
+              "ic_sup": 55.292225135152066,
+              "z": 158.89759867316448,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.6685268085933888,
+              "erro_padrao": 0.18864608844266723,
+              "ic_inf": 0.29878726942140327,
+              "ic_sup": 1.0382663477653742,
+              "z": 3.5438148445710578,
+              "valor_p": 0.0003943821075950199
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.146113193697746,
+              "erro_padrao": 0.19447597760082305,
+              "ic_inf": 0.7649472817419145,
+              "ic_sup": 1.5272791056535775,
+              "z": 5.893340698614364,
+              "valor_p": 3.784649509080361e-09
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.5903600327506043,
+              "erro_padrao": 0.2613852397135739,
+              "ic_inf": 0.07805437682163086,
+              "ic_sup": 1.1026656886795778,
+              "z": 2.2585821349266744,
+              "valor_p": 0.02390939013354098
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.5143744729330824,
+              "erro_padrao": 0.30233395535740143,
+              "ic_inf": -0.07818919087096499,
+              "ic_sup": 1.1069381367371296,
+              "z": 1.701345362696754,
+              "valor_p": 0.08887815452120164
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.6137875861229289,
+              "erro_padrao": 0.37521732535781244,
+              "ic_inf": -0.12162485795383093,
+              "ic_sup": 1.3492000301996887,
+              "z": 1.6358188831968583,
+              "valor_p": 0.1018774987614088
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.2874477690479151,
+              "erro_padrao": 0.15659308129893684,
+              "ic_inf": 0.9805309694738462,
+              "ic_sup": 1.594364568621984,
+              "z": 8.22161335844827,
+              "valor_p": 2.0078359664649931e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.230418940163455,
+              "erro_padrao": 0.5651160637155969,
+              "ic_inf": -8.338026072131067,
+              "ic_sup": -6.122811808195843,
+              "z": -12.794573370687745,
+              "valor_p": 1.758153296326294e-37
+            }
+          ],
+          "r2_marginal": 0.00514319113480097,
+          "r2_condicional": 0.058419101420639684
+        },
+        "sem_afastamentos_longos": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 70858,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -304458.51605418284,
+          "variancia_residual": 311.6761679894624,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 16.23108771703868,
+              "rest_1": -0.4583533728951854,
+              "rest_2": -0.47994553717735455,
+              "rest_3p": -1.6751534931539676
+            },
+            "rest_1": {
+              "Group": -0.4583533728951854,
+              "rest_1": 1.3608982777759788,
+              "rest_2": 1.0600396773809233,
+              "rest_3p": 1.0865159794318668
+            },
+            "rest_2": {
+              "Group": -0.47994553717735455,
+              "rest_1": 1.0600396773809233,
+              "rest_2": 1.4780051165483865,
+              "rest_3p": 0.5961562059157982
+            },
+            "rest_3p": {
+              "Group": -1.6751534931539676,
+              "rest_1": 1.0865159794318668,
+              "rest_2": 0.5961562059157982,
+              "rest_3p": 1.5065721650840975
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0,
+              "rest_1": -0.09752451224214545,
+              "rest_2": -0.09798964325244469,
+              "rest_3p": -0.33875508671206717
+            },
+            "rest_1": {
+              "Group": -0.09752451224214545,
+              "rest_1": 0.9999999999999999,
+              "rest_2": 0.7474313680220931,
+              "rest_3p": 0.7588017363505506
+            },
+            "rest_2": {
+              "Group": -0.09798964325244469,
+              "rest_1": 0.7474313680220931,
+              "rest_2": 0.9999999999999999,
+              "rest_3p": 0.399509518344532
+            },
+            "rest_3p": {
+              "Group": -0.33875508671206717,
+              "rest_1": 0.7588017363505506,
+              "rest_2": 0.399509518344532,
+              "rest_3p": 1.0
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 54.76879543001473,
+              "erro_padrao": 0.2790254214698243,
+              "ic_inf": 54.22191565316276,
+              "ic_sup": 55.31567520686669,
+              "z": 196.2860413990551,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.8090062462115734,
+              "erro_padrao": 0.15827906059541785,
+              "ic_inf": 0.4987849879377215,
+              "ic_sup": 1.1192275044854252,
+              "z": 5.1112651488341845,
+              "valor_p": 3.2000846788608663e-07
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.2006106008567858,
+              "erro_padrao": 0.16589329591795396,
+              "ic_inf": 0.8754657155809504,
+              "ic_sup": 1.5257554861326212,
+              "z": 7.237246051525633,
+              "valor_p": 4.578870100436341e-13
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.5554018933609183,
+              "erro_padrao": 0.19879007337297264,
+              "ic_inf": 0.16578050906581715,
+              "ic_sup": 0.9450232776560195,
+              "z": 2.793911607039179,
+              "valor_p": 0.005207471065203203
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.46456920468174706,
+              "erro_padrao": 0.2485993027298584,
+              "ic_inf": -0.022676475250545336,
+              "ic_sup": 0.9518148846140395,
+              "z": 1.8687470140918834,
+              "valor_p": 0.06165801974030466
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.6189674948000279,
+              "erro_padrao": 0.3107734528496486,
+              "ic_inf": 0.009862719863560021,
+              "ic_sup": 1.2280722697364959,
+              "z": 1.99170002818575,
+              "valor_p": 0.04640398063531377
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.1345018195985266,
+              "erro_padrao": 0.13342858262028426,
+              "ic_inf": 0.8729866031545425,
+              "ic_sup": 1.3960170360425108,
+              "z": 8.502689583588936,
+              "valor_p": 1.8524777891028055e-17
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.867231978327741,
+              "erro_padrao": 0.4758110793729026,
+              "ic_inf": -8.799804557343759,
+              "ic_sup": -6.934659399311723,
+              "z": -16.53436063047627,
+              "valor_p": 2.075688549638788e-61
+            }
+          ],
+          "r2_marginal": 0.005536059034178642,
+          "r2_condicional": 0.05539862471398116
+        },
+        "com_efeito_temporada": {
+          "estrutura_final": "maxima",
+          "caminho_estrutura": [
+            {
+              "estrutura": "maxima",
+              "otimizador": "lbfgs",
+              "avisos": [],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 71517,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -307205.64951956394,
+          "variancia_residual": 311.0418376274678,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 15.903965727147657,
+              "rest_1": -0.5526266563213506,
+              "rest_2": -0.6946633024712443,
+              "rest_3p": -1.6953700941750673
+            },
+            "rest_1": {
+              "Group": -0.5526266563213506,
+              "rest_1": 1.4884095289692807,
+              "rest_2": 1.205353781802176,
+              "rest_3p": 0.8984343133750452
+            },
+            "rest_2": {
+              "Group": -0.6946633024712443,
+              "rest_1": 1.205353781802176,
+              "rest_2": 1.3082415485393764,
+              "rest_3p": 0.6070047699135074
+            },
+            "rest_3p": {
+              "Group": -1.6953700941750673,
+              "rest_1": 0.8984343133750452,
+              "rest_2": 0.6070047699135074,
+              "rest_3p": 0.9685599637295854
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0,
+              "rest_1": -0.11358419204300409,
+              "rest_2": -0.15229220409578204,
+              "rest_3p": -0.431964986494321
+            },
+            "rest_1": {
+              "Group": -0.11358419204300409,
+              "rest_1": 1.0,
+              "rest_2": 0.8637923331955737,
+              "rest_3p": 0.7482760635254145
+            },
+            "rest_2": {
+              "Group": -0.15229220409578204,
+              "rest_1": 0.8637923331955737,
+              "rest_2": 1.0,
+              "rest_3p": 0.5392434497108917
+            },
+            "rest_3p": {
+              "Group": -0.431964986494321,
+              "rest_1": 0.7482760635254145,
+              "rest_2": 0.5392434497108917,
+              "rest_3p": 1.0000000000000002
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 53.69127567781727,
+              "erro_padrao": 0.3200106303333333,
+              "ic_inf": 53.06406636769398,
+              "ic_sup": 54.318484987940565,
+              "z": 167.77966288773194,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.8463469363043019,
+              "erro_padrao": 0.15987209068629962,
+              "ic_inf": 0.5330033964260332,
+              "ic_sup": 1.1596904761825706,
+              "z": 5.293900471752762,
+              "valor_p": 1.1973461583450095e-07
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.2560928420296273,
+              "erro_padrao": 0.16993186170298583,
+              "ic_inf": 0.9230325132659338,
+              "ic_sup": 1.5891531707933209,
+              "z": 7.391744134628973,
+              "valor_p": 1.4491518729507456e-13
+            },
+            {
+              "termo": "C(season)[T.2018-19]",
+              "rotulo": "C(season)[T.2018-19]",
+              "estimativa": 0.04096910907361884,
+              "erro_padrao": 0.23465587441753988,
+              "ic_inf": -0.4189479535455132,
+              "ic_sup": 0.5008861716927508,
+              "z": 0.17459230106773116,
+              "valor_p": 0.8613999985249536
+            },
+            {
+              "termo": "C(season)[T.2019-20]",
+              "rotulo": "C(season)[T.2019-20]",
+              "estimativa": 1.0943763923653071,
+              "erro_padrao": 0.2592145213245846,
+              "ic_inf": 0.5863252662993315,
+              "ic_sup": 1.6024275184312828,
+              "z": 4.221894617527793,
+              "valor_p": 2.4225737445718402e-05
+            },
+            {
+              "termo": "C(season)[T.2020-21]",
+              "rotulo": "C(season)[T.2020-21]",
+              "estimativa": 1.6317803680624732,
+              "erro_padrao": 0.26702382436331235,
+              "ic_inf": 1.108423289296232,
+              "ic_sup": 2.1551374468287143,
+              "z": 6.110991676316771,
+              "valor_p": 9.90139309338303e-10
+            },
+            {
+              "termo": "C(season)[T.2021-22]",
+              "rotulo": "C(season)[T.2021-22]",
+              "estimativa": 1.107666264880157,
+              "erro_padrao": 0.2583764315406501,
+              "ic_inf": 0.6012577646065039,
+              "ic_sup": 1.61407476515381,
+              "z": 4.287025168183302,
+              "valor_p": 1.8108178372197733e-05
+            },
+            {
+              "termo": "C(season)[T.2022-23]",
+              "rotulo": "C(season)[T.2022-23]",
+              "estimativa": 2.724293236694202,
+              "erro_padrao": 0.2608638774646161,
+              "ic_inf": 2.2130094319960847,
+              "ic_sup": 3.235577041392319,
+              "z": 10.443351770939342,
+              "valor_p": 1.5716162772894975e-25
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.5442847121051341,
+              "erro_padrao": 0.1999138080858208,
+              "ic_inf": 0.1524608482446731,
+              "ic_sup": 0.936108575965595,
+              "z": 2.722596889712984,
+              "valor_p": 0.006477103736923568
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.48639321643911393,
+              "erro_padrao": 0.24780019352203048,
+              "ic_inf": 0.0007137617738786073,
+              "ic_sup": 0.9720726711043493,
+              "z": 1.9628443768582915,
+              "valor_p": 0.04966425960177212
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.43357135173577604,
+              "erro_padrao": 0.2964848581824018,
+              "ic_inf": -0.14752829226319703,
+              "ic_sup": 1.014670995734749,
+              "z": 1.4623726634600567,
+              "valor_p": 0.1436391162784183
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.099051882099993,
+              "erro_padrao": 0.13266909927830453,
+              "ic_inf": 0.8390252256531473,
+              "ic_sup": 1.359078538546839,
+              "z": 8.284158768534896,
+              "valor_p": 1.189468404668632e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.912690402168076,
+              "erro_padrao": 0.47317682779111153,
+              "ic_inf": -8.840099942957567,
+              "ic_sup": -6.985280861378587,
+              "z": -16.72248076708695,
+              "valor_p": 8.989789613967454e-63
+            }
+          ],
+          "r2_marginal": 0.008379877713330201,
+          "r2_condicional": 0.05669116091640654
+        },
+        "apenas_intercepto": {
+          "estrutura_final": "intercepto",
+          "caminho_estrutura": [
+            {
+              "estrutura": "intercepto",
+              "otimizador": "bfgs",
+              "avisos": [
+                "lbfgs: The Hessian matrix at the estimated parameter values is not positive definite.",
+                "lbfgs: The MLE may be on the boundary of the parameter space."
+              ],
+              "convergiu": true,
+              "problemas_singularidade": [],
+              "aceito": true
+            }
+          ],
+          "observacoes": 71517,
+          "jogadores": 439,
+          "log_verossimilhanca_reml": -307279.38960480154,
+          "variancia_residual": 311.87625553606273,
+          "cov_efeitos_aleatorios": {
+            "Group": {
+              "Group": 16.26876209279159
+            }
+          },
+          "correlacoes_efeitos_aleatorios": {
+            "Group": {
+              "Group": 1.0
+            }
+          },
+          "efeitos_fixos": [
+            {
+              "termo": "Intercept",
+              "rotulo": "Intercepto (B2B)",
+              "estimativa": 54.76058900849315,
+              "erro_padrao": 0.27711462987118446,
+              "ic_inf": 54.21745431435648,
+              "ic_sup": 55.30372370262982,
+              "z": 197.60988091443735,
+              "valor_p": 0.0
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.meio]",
+              "rotulo": "PER: meio vs. início",
+              "estimativa": 0.8265341830297557,
+              "erro_padrao": 0.15765404797220042,
+              "ic_inf": 0.5175379269872928,
+              "ic_sup": 1.1355304390722185,
+              "z": 5.242708282222482,
+              "valor_p": 1.582366105268229e-07
+            },
+            {
+              "termo": "C(season_period, Treatment('inicio'))[T.fim]",
+              "rotulo": "PER: fim vs. início",
+              "estimativa": 1.2279444947268083,
+              "erro_padrao": 0.16505679281247473,
+              "ic_inf": 0.9044391254106682,
+              "ic_sup": 1.5514498640429486,
+              "z": 7.439527170032363,
+              "valor_p": 1.0104631720866195e-13
+            },
+            {
+              "termo": "rest_1",
+              "rotulo": "1 dia vs. B2B",
+              "estimativa": 0.5586418999859625,
+              "erro_padrao": 0.18605227210003256,
+              "ic_inf": 0.1939861474280523,
+              "ic_sup": 0.9232976525438726,
+              "z": 3.00260724408463,
+              "valor_p": 0.002676776412412844
+            },
+            {
+              "termo": "rest_2",
+              "rotulo": "2 dias vs. B2B",
+              "estimativa": 0.45495088410070955,
+              "erro_padrao": 0.2358060882755679,
+              "ic_inf": -0.007220556254676214,
+              "ic_sup": 0.9171223244560953,
+              "z": 1.929343247359434,
+              "valor_p": 0.05368826417960854
+            },
+            {
+              "termo": "rest_3p",
+              "rotulo": "3+ dias vs. B2B",
+              "estimativa": 0.437391358045376,
+              "erro_padrao": 0.28836554277686816,
+              "ic_inf": -0.1277947201796299,
+              "ic_sup": 1.0025774362703819,
+              "z": 1.5167948078450595,
+              "valor_p": 0.12931849835742287
+            },
+            {
+              "termo": "is_home",
+              "rotulo": "LOCAL (casa)",
+              "estimativa": 1.097584343801866,
+              "erro_padrao": 0.13275479522304864,
+              "ic_inf": 0.8373897263897006,
+              "ic_sup": 1.3577789612140314,
+              "z": 8.267756670919148,
+              "valor_p": 1.365031360143854e-16
+            },
+            {
+              "termo": "opp_quality",
+              "rotulo": "QUAL (win% adv. - 0,5)",
+              "estimativa": -7.901118471133696,
+              "erro_padrao": 0.473547980770966,
+              "ic_inf": -8.829255458396455,
+              "ic_sup": -6.972981483870937,
+              "z": -16.684937518411918,
+              "valor_p": 1.6868242680873696e-62
+            }
+          ],
+          "r2_marginal": 0.005517973800118987,
+          "r2_condicional": 0.054822368566527724
+        }
+      }
+    }
+  }
+}
