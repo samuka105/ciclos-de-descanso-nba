@@ -74,7 +74,7 @@ def calcular_efg(fgm, fg3m, fga):
 
 
 def calcular_ts(pts, fga, fta):
-    """TS% = PTS / (2 x (FGA + 0,44 x FTA)); fator 0,44 de Kubatko et al. (2007)."""
+    """TS% = PTS / (2 x (FGA + 0,44 x FTA)); fator 0,44 de Kubatko"""
     tentativas = (fga + 0.44 * fta).astype(float)
     return pts / (2 * tentativas.where(tentativas > 0))
 

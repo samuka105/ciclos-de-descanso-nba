@@ -1,0 +1,28 @@
+coluna,tipo,unidade,definicao,dominio,origem,politica_ausencia
+player_id,inteiro,,Identificador do jogador na NBA,>0,PLAYER_ID (nba_api),não admite
+player_nome,texto,,Nome do jogador,texto livre,PLAYER_NAME (nba_api),não admite
+season,texto,,Temporada regular no formato AAAA-AA,2017-18 a 2022-23,nome do arquivo bruto,não admite
+game_id,texto,,Identificador da partida (com zeros à esquerda),texto,GAME_ID (nba_api),não admite
+game_data,data,AAAA-MM-DD,Data da partida,dentro da temporada,GAME_DATE (nba_api),não admite
+team,texto,,Sigla da equipe do jogador na partida,siglas da NBA,TEAM_ABBREVIATION (nba_api),não admite
+opponent,texto,,Sigla do adversário,siglas da NBA,último termo de MATCHUP,não admite
+dias_descanso,inteiro,dias,Dias de calendário sem jogo entre a partida anterior DO PRÓPRIO JOGADOR e a atual (dias seguidos = 0),>=0,derivado de game_data por jogador e temporada,primeira partida da temporada é ausência estrutural e é excluída
+rest_cat,categórico ordenado,,Ciclo de descanso,B2B; 1; 2; 3+ (B2B = 0 dias; 3+ = 3 ou mais),derivado de dias_descanso (Esteves et al. 2021),segue dias_descanso
+rest_1,inteiro,,Indicador de 1 dia de descanso (B2B é a referência),0 ou 1,derivado de rest_cat,não admite
+rest_2,inteiro,,Indicador de 2 dias de descanso,0 ou 1,derivado de rest_cat,não admite
+rest_3p,inteiro,,Indicador de 3 ou mais dias de descanso,0 ou 1,derivado de rest_cat,não admite
+afastamento_longo,inteiro,,Indicador de retorno após mais de LIMITE_AFASTAMENTO_LONGO dias (pausa do All-Star; lesão; interrupção de 2020),0 ou 1,derivado de dias_descanso,não admite
+is_home,inteiro,,LOCAL: 1 se jogo em casa e 0 se fora,0 ou 1,MATCHUP ('vs.' = casa; '@' = fora),não admite
+opp_quality,decimal,proporção,"QUAL: aproveitamento do adversário na temporada menos 0,5","-0,5 a 0,5",win% calculado do log de equipes,não admite
+season_period,categórico ordenado,,PER: terço da temporada pela fração de dias decorridos,inicio; meio; fim,derivado de game_data e das datas extremas da temporada,não admite
+temporada_atipica,inteiro,,1 para as temporadas 2019-20 e 2020-21,0 ou 1,derivado de season,não admite
+min,decimal,minutos,Minutos jogados na partida (o log arredonda: aparições de segundos saem como 0),>=0,MIN (nba_api),não admite
+fgm,inteiro,,Cestas de quadra convertidas,0 a fga,FGM (nba_api),não admite
+fga,inteiro,,Tentativas de cesta de quadra,>=MIN_FGA,FGA (nba_api),partidas com fga < MIN_FGA são excluídas
+fg3m,inteiro,,Cestas de três pontos convertidas,0 a fgm,FG3M (nba_api),não admite
+fta,inteiro,,Tentativas de lance livre,>=0,FTA (nba_api),não admite
+pts,inteiro,,Pontos marcados,>=0,PTS (nba_api),não admite
+efg,decimal,proporção,"Effective Field Goal Percentage = (fgm + 0,5 x fg3m) / fga","0 a 1,5",derivado (Kubatko et al. 2007),indefinida quando fga = 0 (excluída pelo filtro de fga)
+ts,decimal,proporção,"True Shooting Percentage = pts / (2 x (fga + 0,44 x fta))","0 a 1,5",derivado (Kubatko et al. 2007),indefinida sem tentativas (excluída pelo filtro de fga)
+dias_descanso_equipe,decimal,dias,Descanso calculado pelo calendário da equipe (apenas para comparação; não entra no modelo),>=0,derivado do log de equipes,ausente no primeiro jogo da equipe
+rest_cat_equipe,categórico,,Ciclo de descanso pelo calendário da equipe (comparação),B2B; 1; 2; 3+,derivado de dias_descanso_equipe,segue dias_descanso_equipe
