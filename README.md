@@ -17,7 +17,6 @@ Um único comando baixa os dados, monta o painel, ajusta os modelos e gera tabel
 ## Requisitos
 
 - Python 3.11 ou superior
-- Internet, para baixar os dados do portal de estatísticas da NBA
 - `make` (opcional)
 
 ## Instalação
